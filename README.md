@@ -31,7 +31,7 @@
 | 프로젝트 | 소개 | 담당 | 레포 |
 | --- | --- | --- | --- |
 | 🌐 **GlobalGates** | B2B 무역 네트워킹 플랫폼 · [Live](https://www.globalgates.ai.kr) | 백엔드: 뉴스 · 커뮤니티 · 북마크 · 실시간 채팅 · AI 회의 어시스턴트, AWS 배포 | [back2](https://github.com/fullypigchan/back2) · [globalgates-aws](https://github.com/fullypigchan/globalgates-aws) · [globalgates-ai-contents](https://github.com/fullypigchan/globalgates-ai-contents) |
-| 🎯 **TRY-CATCH** | 단계형 체험 기반 취업 플랫폼 | 백엔드: 회원 · 마이페이지 · 알림 · 별 포인트 / 퍼블리싱: Q&A · 마이페이지 | [back](https://github.com/fullypigchan/back) · [front](https://github.com/fullypigchan/front) · [aws-trytcatch](https://github.com/fullypigchan/aws-trytcatch) |
+| 🎯 **TRY-CATCH** | 단계형 체험 기반 취업 플랫폼 | 백엔드: 회원 · 마이페이지 · 알림 · 별 포인트 / 퍼블리싱: Q&A · 마이페이지 | [back](https://github.com/fullypigchan/back) · [front](https://github.com/fullypigchan/front) · [trycatch-oracle](https://github.com/fullypigchan/trycatch-oracle) |
 | ✨ **Clausion** | AI 학습 관리 플랫폼 (ClassPulse Twin) | 교육 운영자 콘솔 (React + TypeScript) | [clausion](https://github.com/fullypigchan/clausion) |
 | 🎬 **Bideo** | 작품 경매 · 콘테스트 아트 플랫폼 | 관리자 도메인 (API · 화면) | [back_bideo_new](https://github.com/fullypigchan/back_bideo_new) · [front_bideo](https://github.com/fullypigchan/front_bideo) |
 
