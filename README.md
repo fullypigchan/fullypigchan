@@ -1,6 +1,8 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=280&section=header&text=fullypigchan&fontAlign=50&fontAlignY=40&fontSize=60&fontColor=ffffff)
 
-<h3 align="center">안녕하세요 개발자 김윤찬 입니다.</h3>
+<h3 align="center">안녕하세요, 백엔드 개발자 김윤찬입니다.</h3>
+<p align="center">Spring Boot 기반 서버 개발과 AWS 배포를 직접 해 본 경험을 쌓고 있습니다.<br>
+대표 프로젝트 <b>GlobalGates</b>는 EC2 2대 + Nginx 로드밸런싱 구성으로 지금도 운영 중입니다 → <a href="https://www.globalgates.ai.kr">www.globalgates.ai.kr</a></p>
 
 <p align="center">
   <a href="https://github.com/fullypigchan">
@@ -24,27 +26,18 @@
 
 | Communication | Management | Environment | API |
 | --- | --- | --- | --- |
-| <span><img alt="Slack" src="https://img.shields.io/badge/Slack-4A154B.svg?style=round-square&logo=Slack&logoColor=white"/></span> <span><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=round-square&logo=Discord&logoColor=white"/></span> | <span><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=round-square&logo=Git&logoColor=white"/></span> <span><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=round-square&logo=GitHub&logoColor=white"/></span> <span><img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=round-square&logo=Gradle&logoColor=white"/></span> <span><img alt="YAML" src="https://img.shields.io/badge/-yml-brightgreen"/></span> | <span><img alt="Spring Boot" src="https://img.shields.io/badge/SpringBoot-6DB33F?style=round-square&logo=Spring&logoColor=black"/></span> <span><img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=round-square&logo=JUnit&logoColor=white"/></span> | <span><img alt="JDBC" src="https://img.shields.io/badge/-JDBC-blue"/></span> <span><img alt="WebSocket" src="https://img.shields.io/badge/-WebSocket-orange"/></span> <span><img alt="REST" src="https://img.shields.io/badge/-REST-green"/></span> <span><img alt="Kakao Map" src="https://img.shields.io/badge/-Kakao%20Map-FFCD00?logo=kakao&logoColor=000000"/></span> <span><img alt="Kakao Login" src="https://img.shields.io/badge/-KAKAO login-FFCD00?logo=kakao&logoColor=000000"/></span> <span><img alt="BootPay" src="https://img.shields.io/badge/-BootPay-sky"/></span> <span><img alt="SMTP Gmail" src="https://img.shields.io/badge/-SMTP Gmail-EA4335?logo=gmail&logoColor=white"/></span> <span><img alt="Naver Login" src="https://img.shields.io/badge/-Naver login-03C75A?logo=naver&logoColor=white"/></span> <span><img alt="Google Login" src="https://img.shields.io/badge/-Google login-4285F4?logo=google&logoColor=white"/></span> <span><img alt="Facebook Login" src="https://img.shields.io/badge/-Facebook login-1877F2?logo=facebook&logoColor=white"/></span> <span><img alt="SOLAPI" src="https://img.shields.io/badge/-SOLAPI-00C2FF"/></span> <span><img alt="OAuth2" src="https://img.shields.io/badge/-OAuth2-gray"/></span> <span><img alt="JWT" src="https://img.shields.io/badge/-JWT-000000?logo=jsonwebtokens&logoColor=white"/></span> <span><img alt="Spring Security" src="https://img.shields.io/badge/-Spring Security-6DB33F?logo=springsecurity&logoColor=white"/></span> |
+| <span><img alt="Slack" src="https://img.shields.io/badge/Slack-4A154B.svg?style=round-square&logo=Slack&logoColor=white"/></span> <span><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=round-square&logo=Discord&logoColor=white"/></span> | <span><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=round-square&logo=Git&logoColor=white"/></span> <span><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=round-square&logo=GitHub&logoColor=white"/></span> <span><img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=round-square&logo=Gradle&logoColor=white"/></span> <span><img alt="YAML" src="https://img.shields.io/badge/-yml-brightgreen"/></span> | <span><img alt="Spring Boot" src="https://img.shields.io/badge/SpringBoot-6DB33F?style=round-square&logo=Spring&logoColor=black"/></span> <span><img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=round-square&logo=JUnit&logoColor=white"/></span> | <span><img alt="JDBC" src="https://img.shields.io/badge/-JDBC-blue"/></span> <span><img alt="WebSocket" src="https://img.shields.io/badge/-WebSocket-orange"/></span> <span><img alt="REST" src="https://img.shields.io/badge/-REST-green"/></span> <span><img alt="Kakao Map" src="https://img.shields.io/badge/-Kakao%20Map-FFCD00?logo=kakao&logoColor=000000"/></span> <span><img alt="Kakao Login" src="https://img.shields.io/badge/-KAKAO login-FFCD00?logo=kakao&logoColor=000000"/></span> <span><img alt="BootPay" src="https://img.shields.io/badge/-BootPay-sky"/></span> <span><img alt="SMTP Gmail" src="https://img.shields.io/badge/-SMTP Gmail-EA4335?logo=gmail&logoColor=white"/></span> <span><img alt="Naver Login" src="https://img.shields.io/badge/-Naver login-03C75A?logo=naver&logoColor=white"/></span> <span><img alt="Google Login" src="https://img.shields.io/badge/-Google login-4285F4?logo=google&logoColor=white"/></span> <span><img alt="Facebook Login" src="https://img.shields.io/badge/-Facebook login-1877F2?logo=facebook&logoColor=white"/></span> <span><img alt="SOLAPI" src="https://img.shields.io/badge/-SOLAPI-00C2FF"/></span> <span><img alt="OAuth2" src="https://img.shields.io/badge/-OAuth2-gray"/></span> <span><img alt="JWT" src="https://img.shields.io/b<h2 align="center">Projects</h2>
 
-</p>
-
-<br>
-
-<h2 align="center">Portfolio Repositories</h2>
-
-<table width="100%">
-  <tr>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/globalgates-aws"><b>globalgates-aws</b></a></td>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/back2"><b>back2</b></a></td>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/back_bideo_new"><b>back_bideo_new</b></a></td>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/clausion"><b>clausion</b></a></td>
-  </tr>
-  <tr>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/front_bideo"><b>front_bideo</b></a></td>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/back"><b>back</b></a></td>
-    <td width="25%" align="center"><a href="https://github.com/fullypigchan/front"><b>front</b></a></td>
-    <td width="25%" align="center"></td>
-  </tr>
-</table>
+| 프로젝트 | 소개 | 담당 | 레포 |
+| --- | --- | --- | --- |
+| 🌐 **GlobalGates** | B2B 무역 네트워킹 플랫폼 · [Live](https://www.globalgates.ai.kr) | 백엔드: 뉴스 · 커뮤니티 · 북마크 · 실시간 채팅 · AI 회의 어시스턴트, AWS 배포 | [back2](https://github.com/fullypigchan/back2) · [globalgates-aws](https://github.com/fullypigchan/globalgates-aws) · [globalgates-ai-contents](https://github.com/fullypigchan/globalgates-ai-contents) |
+| 🎯 **TRY-CATCH** | 단계형 체험 기반 취업 플랫폼 | 백엔드: 회원 · 마이페이지 · 알림 · 별 포인트 / 퍼블리싱: Q&A · 마이페이지 | [back](https://github.com/fullypigchan/back) · [front](https://github.com/fullypigchan/front) · [aws-trytcatch](https://github.com/fullypigchan/aws-trytcatch) |
+| ✨ **Clausion** | AI 학습 관리 플랫폼 (ClassPulse Twin) | 교육 운영자 콘솔 (React + TypeScript) | [clausion](https://github.com/fullypigchan/clausion) |
+| 🎬 **Bideo** | 작품 경매 · 콘테스트 아트 플랫폼 | 관리자 도메인 (API · 화면) | [back_bideo_new](https://github.com/fullypigchan/back_bideo_new) · [front_bideo](https://github.com/fullypigchan/front_bideo) |
 
 <br>
+
+<h2 align="center">Certificates</h2>
+
+<p align="center">Hugging Face Agents Course (Certificate of Excellence) · <a href="https://github.com/fullypigchan/hf-agents-course-gaia-agent">GAIA agent</a><br>
+Anthropic Academy 13개 과정 수료 (Claude API · MCP · Claude Code · Agent Skills 등)</p>
